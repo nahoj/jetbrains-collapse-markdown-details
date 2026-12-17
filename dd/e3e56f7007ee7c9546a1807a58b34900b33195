@@ -1,0 +1,27 @@
+.github/dependabot.yml
+  s_d8c85cc9973a00::t_daca0884afda27 15-19
+build.gradle.kts
+  s_d8c85cc9973a00::t_bd293f660c9feb 3-14,18-19
+gradle/wrapper/gradle-wrapper.properties
+  s_d8c85cc9973a00::t_e3fa719c14da39 3
+gradlew
+  s_d8c85cc9973a00::t_5f5add1801aea4 23,32
+gradlew.bat
+  s_d8c85cc9973a00::t_bec5b7d85a68cd 22,29-55,75-79,82,90-94,97,104,107,109
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "dde3e56f7007ee7c9546a1807a58b34900b33195",
+  "prompts": {},
+  "sessions": {
+    "s_d8c85cc9973a00": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "4ffaf166-b1f4-4ae2-a53c-9207b9d2090f",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Claude <nahoj@crans.org>"
+    }
+  }
+}
