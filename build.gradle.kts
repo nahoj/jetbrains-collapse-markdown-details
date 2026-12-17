@@ -58,6 +58,13 @@ dependencies {
   }
 }
 
+// The project has no tests. The IntelliJ Platform Gradle Plugin still creates a `testUi` source set
+// and adds IDE Starter to it (with dozens of transitive deps that Dependabot then flags). Drop them.
+// Remove this block (and add a `testFramework(...)` dependency) when adding tests.
+configurations.matching { it.name == "testUiImplementation" }.configureEach {
+  withDependencies { clear() }
+}
+
 intellijPlatform {
   pluginConfiguration {
     // Open-ended compatibility from 252 (2025.2) and up
